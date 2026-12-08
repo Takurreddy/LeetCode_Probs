@@ -2,8 +2,8 @@
 # Problem: 283. Move Zeroes
 # Difficulty: Easy
 # Topics: Array, Two Pointers
-# Runtime: 5 ms (Beats 49.9%)
-# Memory: 20.6 MB (Beats 25.7%)
+# Runtime: 5 ms (Beats 51.6%)
+# Memory: 20.6 MB (Beats 7.7%)
 # Submitted: Oct 5, 2026
 # Link: https://leetcode.com/problems/move-zeroes/
 # ═══════════════════════════════════════════════════════
