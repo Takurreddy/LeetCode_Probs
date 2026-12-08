@@ -2,8 +2,8 @@
 # Problem: 268. Missing Number
 # Difficulty: Easy
 # Topics: Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting
-# Runtime: 1413 ms (Beats 5.0%)
-# Memory: 20.3 MB (Beats 76.2%)
+# Runtime: 1413 ms (Beats 7.7%)
+# Memory: 20.3 MB (Beats 61.8%)
 # Submitted: Sep 21, 2026
 # Link: https://leetcode.com/problems/missing-number/
 # ═══════════════════════════════════════════════════════
